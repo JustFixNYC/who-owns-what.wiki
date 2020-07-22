@@ -8,7 +8,7 @@ Deployments occur when a deployment's respective branch is pushed to and its tes
 
 ## Deploying to development
 
-Just issue a PR against the default (`master`) branch.  Once the PR is merged, the development instance will be updated.
+Just issue a PR against the default `master` branch.  Once the PR is merged, the development instance will be updated.
 
 ## Deploying to production
 

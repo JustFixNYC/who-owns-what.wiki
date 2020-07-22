@@ -1,1 +1,2 @@
-Welcome to the who-owns-what wiki!
+* [Deployment](Deployment) explains the various deployments of
+  the platform, and how to push a new deployment.
